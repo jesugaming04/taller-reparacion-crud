@@ -27,5 +27,5 @@ Aplicación web full-stack desarrollada con **Node.js**, **Express**, **PostgreS
 ## Instalación y ejecución
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/TU_USUARIO/TU_REPOSITORIO.git)
-   cd TU_REPOSITORIO
+   git clone [https://github.com/jesugaming04/taller-reparacion-crud.git](https://github.com/jesugaming04/taller-reparacion-crud.git)
+   cd taller-reparacion-crud
